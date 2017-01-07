@@ -1,2 +1,2 @@
-Welcome to the "method comparison & bias estimation for clinical chemistry" wiki!
+Welcome to the "Method Comparison & Bias Estimation for Clinical Chemistry" wiki!
 ***
